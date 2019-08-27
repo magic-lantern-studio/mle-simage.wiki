@@ -1,6 +1,13 @@
 This page describes how to build the simage libraries for Coin 3D on the Windows 7/8/10 operating system.
 
-[TOC]
+## Table of Contents
+- [Build Dependencies](#build-dependencies)
+- [Environment Variables](#environment-variables)
+- [Download the Source](#download-the-source)
+  * [Use the Magic Lantern Branch](#use-the-magic-lantern-branch)
+- [Build the simage Libraries](#build-the-simage-libraries)
+- [Build the simage Documentation](#build-the-simage-documentation)
+- [Install the Coin Libraries](#install-the-coin-libraries)
 
 -----
 
