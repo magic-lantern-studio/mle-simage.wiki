@@ -53,7 +53,7 @@ _**simage1sd.lib**_ | _"<workarea>/coin3d-simage-code/build/msvc10"_ | simage li
 _**simage1.dll**_ | _"<workarea>/coin3d-simage-code/build/msvc10"_ | simage library (Release DLL) 
 _**simage1d.dll**_ | _"<workarea>/coin3d-simage-code/build/msvc10"_ | simage library (Debug DLL) 
 
-## Build the simge Documentation
+## Build the simage Documentation
 To generate the simage documentation, do the following:
 
 ~~~~
