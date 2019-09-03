@@ -2,7 +2,7 @@
 
 mle-simage is an image library for Coin3D, a high-level, retained-mode toolkit for effective 3D graphics development. mle-simage is derived from simage v1.7.0 with modifications made to support the WizzerWorks Magic Lantern projects.
 
-Coin3D-simage is Free Software, published under the [BSD 3-clause license](http://opensource.org/licenses/BSD-3-Clause).
+mle-simage is Free Software, published under the [BSD 3-clause license](http://opensource.org/licenses/BSD-3-Clause).
 
 ## Coin3D Licensing
 
