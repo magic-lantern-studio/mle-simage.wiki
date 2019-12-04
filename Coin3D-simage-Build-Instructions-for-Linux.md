@@ -20,13 +20,9 @@ git clone git@github.com:coin3d/mle-simage.git coin3d-simage-code
 ~~~~~
 
 ### Use the Magic Lantern Branch
-To build the source modified for the Wizzer Works Magic Lantern project, switch to the magiclantern branch:
+Note that, unlike the Coin3D git repository, the simage source does not supply a "magiclantern" branch (since no modifications to Magic Lantern are required).
 
-~~~~~
-git checkout magiclantern
-~~~~~
-
-Note that the master branch contains the source from the original Coin3D simage v1.7.0 tar package. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern.
+Note that the master branch contains the source from the original simage v1.7.0 tar package. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern.
 
 ## simage Build Instructions
 These instructions focus on building the simage library using the Wizzer Works source distribution. The instructions are geared towards an Ubuntu 16.04 LTS host development platform.
