@@ -23,13 +23,13 @@ Install the required tools and development libraries:
 Set the COINDIR variable to the installation directory for Coin3D-simage. For these instructions, use C:\Coin3D.
 
 ## Download the Source
-The Wizzer Works Coin 3D source code resides on Github (https://github.com/coin3d/Coin3D-simage). It is in a Git repository and the following instructions can be used to retrieve the source.
+The Wizzer Works Coin 3D source code resides on Github (https://github.com/coin3d/mle-simage). It is in a Git repository and the following instructions can be used to retrieve the source.
 
 In the Git Bash Window, run:
 
 ~~~~
 cd <workarea>
-git clone git@github.com:coin3d/Coin3D-simage.git coin3d-simage-code
+git clone git@github.com:coin3d/mle-simage.git coin3d-simage-code
 ~~~~
 
 A ***coin3d-simage-code*** project will be created in the <workarea> directory.
