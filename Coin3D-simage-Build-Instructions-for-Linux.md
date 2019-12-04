@@ -13,7 +13,7 @@ This page descibes how to build the simage library for Coin 3D.
 -----
 
 ## Download the Source
-The Wizzer Works Coin 3D simage source code resides on Github (https://github.com/coin3d/Coin3D-simage). It is in a Git repository and the following command can be used to retrieve the source:
+The Wizzer Works Coin 3D simage source code resides on Github (https://github.com/coin3d/mle-simage). It is in a Git repository and the following command can be used to retrieve the source:
 
 ~~~~~
 git clone git@github.com:coin3d/Coin3D-simage.git coin3d-simage-code
