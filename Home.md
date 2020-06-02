@@ -22,4 +22,4 @@ mle-simage is built using Linux/Unix Autoconf tools. It is maintained and tested
 For information on how to build Coin3D-simage:
 
 * [[Coin3D simage Build Instructions for Linux]]
-* [Coin3D simage Build Instructions for Windows]]
+* [[Coin3D simage Build Instructions for Windows]]
