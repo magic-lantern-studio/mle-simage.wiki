@@ -17,9 +17,9 @@ This version of simage should work independently of Magic Lantern and may be use
 
 ## Build Environment
 
-Coin3D-simage is built using Linux/Unix Autoconf tools. It is maintained and tested on the Ubuntu 16.04 LTS 64-bit platform, although it should build for other Linux distributons.
+mle-simage is built using Linux/Unix Autoconf tools. It is maintained and tested on the Ubuntu 16.04 LTS 64-bit platform, although it should build for other Linux distributons.
 
 For information on how to build Coin3D-simage:
 
-* [[Coin3D-simage Build Instructions for Linux]]
-* [[Coin3D-simage Build Instructions for Windows]]
+* [[mle-simage Build Instructions for Linux]]
+* [[mle-simage Build Instructions for Windows]]
